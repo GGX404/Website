@@ -1,111 +1,69 @@
-:root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+@import "tailwindcss";
 
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
 
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
-  color-scheme: light dark;
-  color: var(--text);
-  background: var(--bg);
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@theme {
+  /* fonts */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  /* themes */
+  --color-ink-black-50: #e6f7fe;
+  --color-ink-black-100: #cef0fd;
+  --color-ink-black-200: #9ce1fc;
+  --color-ink-black-300: #6bd2fa;
+  --color-ink-black-400: #39c3f9;
+  --color-ink-black-500: #08b3f7;
+  --color-ink-black-600: #0690c6;
+  --color-ink-black-700: #056c94;
+  --color-ink-black-800: #034863;
+  --color-ink-black-900: #022431;
+  --color-ink-black-950: #011923;
 
-  @media (max-width: 1024px) {
-    font-size: 16px;
-  }
-}
+  --color-dark-teal-50: #eaf6fb;
+  --color-dark-teal-100: #d5edf6;
+  --color-dark-teal-200: #aadbee;
+  --color-dark-teal-300: #80c8e5;
+  --color-dark-teal-400: #56b6dc;
+  --color-dark-teal-500: #2ba4d4;
+  --color-dark-teal-600: #2383a9;
+  --color-dark-teal-700: #1a627f;
+  --color-dark-teal-800: #114255;
+  --color-dark-teal-900: #09212a;
+  --color-dark-teal-950: #06171e;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
-  }
+  --color-air-force-blue-50: #eff4f5;
+  --color-air-force-blue-100: #dfe8ec;
+  --color-air-force-blue-200: #c0d2d8;
+  --color-air-force-blue-300: #a0bbc5;
+  --color-air-force-blue-400: #81a4b1;
+  --color-air-force-blue-500: #618e9e;
+  --color-air-force-blue-600: #4e717e;
+  --color-air-force-blue-700: #3a555f;
+  --color-air-force-blue-800: #27393f;
+  --color-air-force-blue-900: #131c20;
+  --color-air-force-blue-950: #0e1416;
 
-  #social .button-icon {
-    filter: invert(1) brightness(2);
-  }
-}
+  --color-ash-grey-50: #f0f4f1;
+  --color-ash-grey-100: #e2e9e2;
+  --color-ash-grey-200: #c4d4c6;
+  --color-ash-grey-300: #a7bea9;
+  --color-ash-grey-400: #8aa88d;
+  --color-ash-grey-500: #6c9370;
+  --color-ash-grey-600: #57755a;
+  --color-ash-grey-700: #415843;
+  --color-ash-grey-800: #2b3b2d;
+  --color-ash-grey-900: #161d16;
+  --color-ash-grey-950: #0f1510;
 
-body {
-  margin: 0;
-}
-
-#root {
-  width: 1126px;
-  max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
-}
-
-h1,
-h2 {
-  font-family: var(--heading);
-  font-weight: 500;
-  color: var(--text-h);
-}
-
-h1 {
-  font-size: 56px;
-  letter-spacing: -1.68px;
-  margin: 32px 0;
-  @media (max-width: 1024px) {
-    font-size: 36px;
-    margin: 20px 0;
-  }
-}
-h2 {
-  font-size: 24px;
-  line-height: 118%;
-  letter-spacing: -0.24px;
-  margin: 0 0 8px;
-  @media (max-width: 1024px) {
-    font-size: 20px;
-  }
-}
-p {
-  margin: 0;
-}
-
-code,
-.counter {
-  font-family: var(--mono);
-  display: inline-flex;
-  border-radius: 4px;
-  color: var(--text-h);
-}
-
-code {
-  font-size: 15px;
-  line-height: 135%;
-  padding: 4px 8px;
-  background: var(--code-bg);
+  --color-beige-50: #f5f9eb;
+  --color-beige-100: #ebf4d7;
+  --color-beige-200: #d6e8b0;
+  --color-beige-300: #c2dd88;
+  --color-beige-400: #aed161;
+  --color-beige-500: #99c639;
+  --color-beige-600: #7b9e2e;
+  --color-beige-700: #5c7722;
+  --color-beige-800: #3d4f17;
+  --color-beige-900: #1f280b;
+  --color-beige-950: #151c08;
 }
