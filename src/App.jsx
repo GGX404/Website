@@ -15,7 +15,7 @@ import '@fontsource/jetbrains-mono/400.css';
 createRoot(document.getElementById('root')).render(
   <Router>
     {/*<NewNav />*/}
-    <Routes>
+    <Routes basename="/Website">
       <Route path="/" element={<Home />}/>
       <Route path="/projects/capstone" element={<Capstone />}/>
     </Routes>

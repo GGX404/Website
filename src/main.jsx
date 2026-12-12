@@ -43,8 +43,8 @@ export default function Home() {
     
     <>
       {/* Fixed full-screen background */}
-      {/* <div ref={vantaRef} className="fixed inset-0 w-screen h-screen -z-10" /> */}
-      <div className="fixed inset-0 w-screen h-screen -z-10 bg-[url('assets/image.png')]"></div>
+      <div ref={vantaRef} className="fixed inset-0 w-screen h-screen -z-10" />
+      {/* <div className="fixed inset-0 w-screen h-screen -z-10 bg-[url('assets/image.png')]"></div> */}
       {/* <div className="fixed inset-0 w-screen h-screen -z-10 bg-ink-black-950/60 pointer-events-none" /> */}
       {/* Scrollable page content */}
       <main className="flex flex-col z-10 min-h-screen text-white p-8">

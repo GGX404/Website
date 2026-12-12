@@ -40,8 +40,8 @@ export default function Capstone() {
 
   return (
     <>
-      {/* <div ref={vantaRef} className="fixed inset-0 w-screen h-screen -z-10" /> */}
-      <div className="fixed inset-0 w-screen h-screen -z-10 bg-[url('assets/image.png')]"></div>
+      <div ref={vantaRef} className="fixed inset-0 w-screen h-screen -z-10" />
+      {/* <div className="fixed inset-0 w-screen h-screen -z-10 bg-[url('assets/image.png')]"></div> */}
       <main className="z-10 min-h-screen text-white p-8">
         <div className="flex flex-col gap-3 mx-auto my-5 pt-20">
           <div><h1 className="text-8xl font-extrabold pt-2 font-mono text-teal-500 mx-auto pb-5">Capstone</h1></div>
