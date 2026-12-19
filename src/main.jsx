@@ -43,17 +43,17 @@ export default function Home() {
     
     <>
       {/* Fixed full-screen background */}
-      {/* <div ref={vantaRef} className="fixed inset-0 w-screen h-screen -z-10" /> */}
-      <div className="fixed inset-0 w-screen h-screen -z-10 bg-[url('assets/image.png')]"></div>
+      <div ref={vantaRef} className="fixed inset-0 w-screen h-screen -z-10" />
+      {/* <div className="fixed inset-0 w-screen h-screen -z-10 bg-[url('assets/image.png')]"></div> */}
       {/* <div className="fixed inset-0 w-screen h-screen -z-10 bg-ink-black-950/60 pointer-events-none" /> */}
       {/* Scrollable page content */}
       <main className="flex flex-col z-10 min-h-screen text-white p-8">
         <div className="flex flex-col gap-3 mx-auto my-5">
         <h1 className="bg-[url('assets/3920.jpg')] bg-cover bg-center bg-clip-text text-transparent text-8xl font-extrabold pt-2 font-mono">Chase Crawford</h1>
-        <h1 className="text-3xl font-display text-teal-500 px-2">High School Student | Vancouver BC</h1>
+        <h1 className="text-3xl font-display text-teal-500 px-2">High School Student - Grade 11 | Vancouver BC</h1>
         <h1 className="font-mono text-4xl text-air-force-blue-500 mx-auto pb-5 pt-10 font-semibold">Projects</h1>
         <div className="flex flex-row flex-wrap justify-between mx-auto p-5 text-right gap-5">
-          <div className="flex flex-col-reverse justify-baseline content-b w-107 h-60 rounded-2xl bg-cover bg-center bg-no-repeat bg-[url('assets/larpatime.png')]"><div className="flex flex-row-reverse px-2 pb-2 justify-between text-air-force-blue-200 bg-air-force-blue-900/60 pt-2 rounded-b-2xl"><button className="px-2 py-1 border-2 border-air-force-blue-500 rounded-xl bg-air-foce-blue-950/40 hover:bg-air-force-blue-950 hover:text-air-force-blue-300 line-through" 
+          <div className="flex flex-col-reverse justify-baseline content-b w-107 h-60 rounded-2xl bg-cover bg-center bg-no-repeat bg-[url('assets/larpatime.png')]"><div className="flex flex-row-reverse px-2 pb-2 justify-between text-air-force-blue-200 bg-air-force-blue-900/60 pt-2 rounded-b-2xl"><button className="px-2 py-1 border-2 border-air-force-blue-500 rounded-xl bg-air-foce-blue-950/40 hover:bg-air-force-blue-950 hover:text-air-force-blue-300 line-through"
           // onClick={() => navigate('/projects/larpatime')}
           >Not Complete</button><span className="px-1 py-1 font-display font-semibold text-xl">Larpatime</span></div></div>
           <div className="flex flex-col-reverse justify-baseline content-b w-107 h-60 rounded-2xl bg-cover bg-center bg-no-repeat bg-[url('assets/capstone.png')]"><div className="flex flex-row-reverse px-2 pb-2 justify-between text-air-force-blue-200 bg-air-force-blue-900/60 pt-2 rounded-b-2xl"><button className="px-2 py-1 border-2 border-air-force-blue-500 rounded-xl bg-air-foce-blue-950/40 hover:bg-air-force-blue-950 hover:text-air-force-blue-300" onClick={() => navigate('/projects/capstone')}>View Project</button><span className="px-1 py-1 font-display font-semibold text-xl">Capstone</span></div></div>
